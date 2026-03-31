@@ -7,7 +7,8 @@ This crate provides a proc macro to evaluates `include_str!` macros early. This 
 them in the context of a `macro_rules!` declaration, rather than in the context where the macro is
 used.
 
-This is not an officially supported Google product.
+This is not an officially supported Google product. This project is not eligible for the
+[Google Open Source Software Vulnerability Rewards Program](https://bughunters.google.com/open-source-security).
 
 ## Usage
 
