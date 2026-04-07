@@ -3,7 +3,7 @@
 [![crates.io page](https://img.shields.io/crates/v/include-first.svg)](https://crates.io/crates/include-first)
 [![docs.rs page](https://docs.rs/include-first/badge.svg)](https://docs.rs/include-first)
 
-This crate provides a proc macro to evaluates `include_str!` macros early. This can be used to apply
+This crate provides a proc macro to evaluate `include_str!` macros early. This can be used to apply
 them in the context of a `macro_rules!` declaration, rather than in the context where the macro is
 used.
 
